@@ -19,6 +19,7 @@ dependencies = [
   'lxml',
   'dataclasses',
   "tts-utilities>=0.2.1,<1.0.0", 
+  "tts-seq>=0.4.0,<1.0.0",
 ]
 dynamic = ["version"]
 
